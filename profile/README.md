@@ -36,10 +36,15 @@ Where [Carpe Diem](https://space.bilibili.com/312249633) builds open source for 
 </tr>
 </table>
 
-<sub>最新几期 · Latest episodes — <a href="https://space.bilibili.com/312249633/lists/8719249?type=season">全部 33 期</a></sub>
+<sub>最新几期 · Latest episodes — <a href="https://space.bilibili.com/312249633/lists/8719249?type=season">全部 34 期</a></sub>
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="https://www.bilibili.com/video/BV1JGUEzoE7v"><img src="assets/videos/BV1JGUEzoE7v.jpg" width="100%" alt="扔掉你的键盘！" /></a><br />
+<a href="https://www.bilibili.com/video/BV1JGUEzoE7v"><b>扔掉你的键盘！</b></a><br />
+<sub>2026.12.20</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://www.bilibili.com/video/BV1fLU8zWEBK"><img src="assets/videos/BV1fLU8zWEBK.jpg" width="100%" alt="AI 工作太慢？那就同时开五个！" /></a><br />
 <a href="https://www.bilibili.com/video/BV1fLU8zWEBK"><b>AI 工作太慢？那就同时开五个！</b></a><br />
@@ -49,11 +54,6 @@ Where [Carpe Diem](https://space.bilibili.com/312249633) builds open source for 
 <a href="https://www.bilibili.com/video/BV1R3CwzREs6"><img src="assets/videos/BV1R3CwzREs6.jpg" width="100%" alt="多 Agent 到底怎么协作？" /></a><br />
 <a href="https://www.bilibili.com/video/BV1R3CwzREs6"><b>多 Agent 到底怎么协作？</b></a><br />
 <sub>2026.12.05</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://www.bilibili.com/video/BV1VRykzrEZn"><img src="assets/videos/BV1VRykzrEZn.jpg" width="100%" alt="第二季总集篇｜从零做出你的第一个项目" /></a><br />
-<a href="https://www.bilibili.com/video/BV1VRykzrEZn"><b>第二季总集篇｜从零做出你的第一个项目</b></a><br />
-<sub>2026.11.25</sub>
 </td>
 </tr>
 </table>

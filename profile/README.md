@@ -36,10 +36,15 @@ Where [Carpe Diem](https://space.bilibili.com/312249633) builds open source for 
 </tr>
 </table>
 
-<sub>最新几期 · Latest episodes — <a href="https://space.bilibili.com/312249633/lists/8719249?type=season">全部 34 期</a></sub>
+<sub>最新几期 · Latest episodes — <a href="https://space.bilibili.com/312249633/lists/8719249?type=season">全部 35 期</a></sub>
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="https://www.bilibili.com/video/BV1e7SuzxE2K"><img src="assets/videos/BV1e7SuzxE2K.jpg" width="100%" alt="AI 开太多？哪壶开了提哪壶！" /></a><br />
+<a href="https://www.bilibili.com/video/BV1e7SuzxE2K"><b>AI 开太多？哪壶开了提哪壶！</b></a><br />
+<sub>2026.12.25</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://www.bilibili.com/video/BV1JGUEzoE7v"><img src="assets/videos/BV1JGUEzoE7v.jpg" width="100%" alt="扔掉你的键盘！" /></a><br />
 <a href="https://www.bilibili.com/video/BV1JGUEzoE7v"><b>扔掉你的键盘！</b></a><br />
@@ -49,11 +54,6 @@ Where [Carpe Diem](https://space.bilibili.com/312249633) builds open source for 
 <a href="https://www.bilibili.com/video/BV1fLU8zWEBK"><img src="assets/videos/BV1fLU8zWEBK.jpg" width="100%" alt="AI 工作太慢？那就同时开五个！" /></a><br />
 <a href="https://www.bilibili.com/video/BV1fLU8zWEBK"><b>AI 工作太慢？那就同时开五个！</b></a><br />
 <sub>2026.12.18</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://www.bilibili.com/video/BV1R3CwzREs6"><img src="assets/videos/BV1R3CwzREs6.jpg" width="100%" alt="多 Agent 到底怎么协作？" /></a><br />
-<a href="https://www.bilibili.com/video/BV1R3CwzREs6"><b>多 Agent 到底怎么协作？</b></a><br />
-<sub>2026.12.05</sub>
 </td>
 </tr>
 </table>
